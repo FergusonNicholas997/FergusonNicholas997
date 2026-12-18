@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm FergusonNicholas997 🧪
 
-<!--
-**FergusonNicholas997/FergusonNicholas997** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First, solve the problem. Then write the code. Build engineer.
 
-Here are some ideas to get you started:
+> Hello! Writing more R. Mostly JavaScript. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Kotlin & Android` · `Java` · `Python & Django` · `Julia` · `Python & Flask` · `JavaScript & React`
+
+### When I'm not coding
+
+- Into skiing and jazz
+- Usually outside when the weather cooperates
+
+### About me
+
+- 📍 Based in Pune
+- 🔭 Currently building my dotfiles
+- 🎯 Interested in testing and performance
